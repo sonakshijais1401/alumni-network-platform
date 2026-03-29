@@ -1,0 +1,12 @@
+const adminMiddleware = (req, res, next) => {
+  // authMiddleware has already attached req.user
+  if (req.user.role !== "admin") {
+    return res.status(403).json({
+      message: "Access denied. Admins only.",
+    });
+  }
+
+  next();
+};
+
+module.exports = adminMiddleware;
