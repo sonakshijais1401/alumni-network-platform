@@ -20,12 +20,13 @@ const app = express();
 ======================= */
 
 // ✅ Better CORS (more flexible)
-app.use(
-  cors({
-    origin: "http://localhost:3000",
-    credentials: true,
-  })
-);
+app.use(cors({
+  origin: [
+    "http://localhost:3000",
+    "https://alumni-network-platform-frontend.onrender.com"
+  ],
+  credentials: true
+}));
 
 // ✅ Body parser
 app.use(express.json());
