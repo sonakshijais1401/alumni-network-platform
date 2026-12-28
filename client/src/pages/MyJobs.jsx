@@ -9,7 +9,7 @@ const MyJobs = () => {
       const token = localStorage.getItem("token");
 
       const res = await axios.get(
-        "http://localhost:5000/api/jobs/myjobs",
+        "https://alumni-network-platform-gem8.onrender.com/api/jobs/myjobs",
         {
           headers: {
             Authorization: `Bearer ${token}`,

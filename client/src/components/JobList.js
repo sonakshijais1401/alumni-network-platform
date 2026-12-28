@@ -14,7 +14,7 @@ function JobList({ jobs, role }) {
         const token = localStorage.getItem("token");
 
         const res = await axios.get(
-          "http://localhost:5000/api/applications/my-applications",
+          "https://alumni-network-platform-gem8.onrender.com/api/applications/my-applications",
           {
             headers: { Authorization: `Bearer ${token}` },
           }
@@ -53,7 +53,7 @@ function JobList({ jobs, role }) {
       formData.append("resume", resume);
 
       await axios.post(
-        `http://localhost:5000/api/applications/${selectedJob._id}`, // ✅ FIXED HERE
+        `https://alumni-network-platform-gem8.onrender.com/api/applications/${selectedJob._id}`, // ✅ FIXED HERE
         formData,
         {
           headers: {

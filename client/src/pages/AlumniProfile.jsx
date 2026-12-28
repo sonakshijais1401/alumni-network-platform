@@ -15,7 +15,7 @@ function AlumniProfile() {
       try {
 
         const res = await axios.get(
-          `http://localhost:5000/api/users/alumni/${id}`,
+          `https://alumni-network-platform-gem8.onrender.com/api/users/alumni/${id}`,
           {
             headers: {
               Authorization: `Bearer ${token}`,

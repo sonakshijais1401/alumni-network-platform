@@ -10,7 +10,7 @@ const StudentDashboard = () => {
         const token = localStorage.getItem("token");
 
         const res = await axios.get(
-          "http://localhost:5000/api/applications/my-applications",
+          "https://alumni-network-platform-gem8.onrender.com/api/applications/my-applications",
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -102,7 +102,7 @@ const StudentDashboard = () => {
               {/* RESUME BUTTON */}
               {app.resume && (
                 <a
-                  href={`http://localhost:5000/${app.resume}`}
+                  href={`https://alumni-network-platform-gem8.onrender.com/${app.resume}`}
                   target="_blank"
                   rel="noreferrer"
                   className="inline-block mt-4 bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600"

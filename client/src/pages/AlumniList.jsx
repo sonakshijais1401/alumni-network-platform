@@ -12,7 +12,7 @@ function AlumniList() {
         const token = localStorage.getItem("token");
 
         const res = await axios.get(
-          "http://localhost:5000/api/users/alumni",
+          "https://alumni-network-platform-gem8.onrender.com/api/users/alumni",
           {
             headers: {
               Authorization: `Bearer ${token}`,

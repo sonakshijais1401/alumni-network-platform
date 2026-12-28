@@ -15,7 +15,7 @@ const AdminDashboard = () => {
   const fetchStats = useCallback(async () => {
     try {
       const res = await axios.get(
-        "http://localhost:5000/api/admin/dashboard",
+        "https://alumni-network-platform-gem8.onrender.com/api/admin/dashboard",
         { headers: { Authorization: `Bearer ${token}` } }
       );
       setStats(res.data);
@@ -27,7 +27,7 @@ const AdminDashboard = () => {
   const fetchJobs = useCallback(async () => {
     try {
       const res = await axios.get(
-        "http://localhost:5000/api/jobs",
+        "https://alumni-network-platform-gem8.onrender.com/api/jobs",
         { headers: { Authorization: `Bearer ${token}` } }
       );
       setJobs(res.data);
@@ -42,7 +42,7 @@ const AdminDashboard = () => {
 
     try {
       await axios.delete(
-        `http://localhost:5000/api/jobs/${id}`,
+        `https://alumni-network-platform-gem8.onrender.com/api/jobs/${id}`,
         { headers: { Authorization: `Bearer ${token}` } }
       );
       fetchJobs();
@@ -54,7 +54,7 @@ const AdminDashboard = () => {
   const handleUpdate = async () => {
     try {
       await axios.put(
-        `http://localhost:5000/api/jobs/${editingJob._id}`,
+        `https://alumni-network-platform-gem8.onrender.com/api/jobs/${editingJob._id}`,
         editingJob,
         { headers: { Authorization: `Bearer ${token}` } }
       );

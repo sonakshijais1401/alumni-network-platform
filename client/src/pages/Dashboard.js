@@ -27,7 +27,7 @@ function Dashboard() {
 
     // ✅ Fetch logged-in user
     axios
-      .get("http://localhost:5000/api/users/me", {
+      .get("https://alumni-network-platform-gem8.onrender.com/api/users/me", {
         headers: {
           Authorization: `Bearer ${token}`,
         },
@@ -40,7 +40,7 @@ function Dashboard() {
 
     // ✅ Fetch all jobs
     axios
-      .get("http://localhost:5000/api/jobs", {
+      .get("https://alumni-network-platform-gem8.onrender.com/api/jobs", {
         headers: {
           Authorization: `Bearer ${token}`,
         },

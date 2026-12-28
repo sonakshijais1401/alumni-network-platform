@@ -8,7 +8,7 @@ function AdminApplications() {
   const fetchApplications = async () => {
     try {
       const res = await axios.get(
-        "http://localhost:5000/api/applications",
+        "https://alumni-network-platform-gem8.onrender.com/api/applications",
         {
           headers: { Authorization: `Bearer ${token}` },
         }
@@ -26,7 +26,7 @@ function AdminApplications() {
   const updateStatus = async (id, status) => {
     try {
       await axios.put(
-        `http://localhost:5000/api/applications/${id}/status`,
+        `https://alumni-network-platform-gem8.onrender.com/api/applications/${id}/status`,
         { status },
         { headers: { Authorization: `Bearer ${token}` } }
       );
@@ -99,7 +99,7 @@ function AdminApplications() {
 
               {/* RESUME BUTTON */}
               <a
-                href={`http://localhost:5000/${app.resume}`}
+                href={`https://alumni-network-platform-gem8.onrender.com/${app.resume}`}
                 target="_blank"
                 rel="noreferrer"
                 className="block text-center text-sm bg-blue-50 text-blue-600 py-1.5 rounded-md hover:bg-blue-100 mb-4"

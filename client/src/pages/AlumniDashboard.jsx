@@ -11,7 +11,7 @@ const AlumniDashboard = () => {
   const fetchJobs = async () => {
     try {
       const res = await axios.get(
-        "http://localhost:5000/api/jobs/my-jobs",
+        "https://alumni-network-platform-gem8.onrender.com/api/jobs/my-jobs",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -35,7 +35,7 @@ const AlumniDashboard = () => {
   const handleDelete = async (jobId) => {
     try {
       await axios.delete(
-        `http://localhost:5000/api/jobs/${jobId}`,
+        `https://alumni-network-platform-gem8.onrender.com/api/jobs/${jobId}`,
         {
           headers: {
             Authorization: `Bearer ${token}`,

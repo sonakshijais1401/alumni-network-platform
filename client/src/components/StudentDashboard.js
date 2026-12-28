@@ -17,7 +17,7 @@ function StudentDashboard() {
     const fetchJobs = async () => {
       try {
         const res = await axios.get(
-          "http://localhost:5000/api/jobs",
+          "https://alumni-network-platform-gem8.onrender.com/api/jobs",
           {
             headers: { Authorization: `Bearer ${token}` }
           }
@@ -31,7 +31,7 @@ function StudentDashboard() {
     const fetchApplications = async () => {
       try {
         const res = await axios.get(
-          "http://localhost:5000/api/applications/my-applications",
+          "https://alumni-network-platform-gem8.onrender.com/api/applications/my-applications",
           {
             headers: { Authorization: `Bearer ${token}` }
           }
@@ -194,7 +194,7 @@ function StudentDashboard() {
                 {/* RESUME BUTTON */}
                 {app.resume && (
                   <a
-                    href={`http://localhost:5000/${app.resume}`}
+                    href={`https://alumni-network-platform-gem8.onrender.com/${app.resume}`}
                     target="_blank"
                     rel="noreferrer"
                     className="inline-block bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700"

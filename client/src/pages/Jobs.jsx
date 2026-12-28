@@ -12,7 +12,7 @@ const Jobs = () => {
   // ✅ Fetch Jobs
   const fetchJobs = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/jobs", {
+      const res = await axios.get("https://alumni-network-platform-gem8.onrender.com/api/jobs", {
         headers: {
           Authorization: `Bearer ${token}`,
         },
@@ -52,7 +52,7 @@ const Jobs = () => {
       formData.append("resume", file);
 
       await axios.post(
-        `http://localhost:5000/api/applications/${jobId}`,
+        `https://alumni-network-platform-gem8.onrender.com/api/applications/${jobId}`,
         formData,
         {
           headers: {

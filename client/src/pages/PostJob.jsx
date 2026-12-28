@@ -21,7 +21,7 @@ const PostJob = () => {
       setMessage("");
 
       await axios.post(
-        "http://localhost:5000/api/jobs",
+        "https://alumni-network-platform-gem8.onrender.com/api/jobs",
         {
           title,
           company,

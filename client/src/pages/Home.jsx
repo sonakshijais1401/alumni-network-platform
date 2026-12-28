@@ -12,7 +12,7 @@ const Home = () => {
     const fetchJobs = async () => {
       try {
         const res = await axios.get(
-          "http://localhost:5000/api/jobs",
+          "https://alumni-network-platform-gem8.onrender.com/api/jobs",
           {
             headers: {
               Authorization: `Bearer ${localStorage.getItem("token")}`,

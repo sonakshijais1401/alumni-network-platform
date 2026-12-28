@@ -8,7 +8,7 @@ function AdminApplications() {
     const token = localStorage.getItem("token");
 
     const res = await axios.get(
-      "http://localhost:5000/api/applications",
+      "https://alumni-network-platform-gem8.onrender.com/api/applications",
       {
         headers: { Authorization: `Bearer ${token}` }
       }
@@ -25,7 +25,7 @@ function AdminApplications() {
     const token = localStorage.getItem("token");
 
     await axios.put(
-      `http://localhost:5000/api/applications/${id}`,
+      `https://alumni-network-platform-gem8.onrender.com/api/applications/${id}`,
       { status },
       {
         headers: { Authorization: `Bearer ${token}` }

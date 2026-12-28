@@ -13,7 +13,7 @@ const AdminUsers = () => {
       const token = localStorage.getItem("token");
 
       const res = await axios.get(
-        "http://localhost:5000/api/users",
+        "https://alumni-network-platform-gem8.onrender.com/api/users",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -36,7 +36,7 @@ const AdminUsers = () => {
       setLoadingId(id);
 
       await axios.put(
-        `http://localhost:5000/api/admin/approve/${id}`,
+        `https://alumni-network-platform-gem8.onrender.com/api/admin/approve/${id}`,
         {},
         {
           headers: {
